@@ -1,87 +1,182 @@
-import PageHeader from '../components/common/PageHeader';
-
-const SERMONS = [
+const MEDIA_VIDEOS = [
   {
+    id: 'renewed-strength',
+    image: '/images/hero-sanctuary.jpg',
+    alt: 'Sermon: Renewed Strength in Waiting',
+    meta: 'Nov 29, 2026 · Sermon',
     title: 'Renewed Strength in Waiting',
-    scripture: 'Isaiah 40:28–31',
-    speaker: 'Ps. Samuel Perera',
-    date: 'Nov 29, 2026',
+    details: 'Ps. Samuel Perera · Isaiah 40:28–31 · 42 min',
+    category: 'Sunday Message',
+    ctaLabel: 'Watch Video',
+    href: 'https://www.youtube.com',
   },
   {
-    title: 'The House of Prayer for All Nations',
-    scripture: 'Isaiah 56:7',
-    speaker: 'Ps. Miriam Fernando',
-    date: 'Nov 22, 2026',
+    id: 'sanctuary-worship',
+    image: '/images/thanksgiving-youth.jpg',
+    alt: 'Worship session: Soar on Wings Like Eagles',
+    meta: 'Nov 22, 2026 · Worship',
+    title: 'Live Sanctuary Worship Session',
+    details: 'Beracah Worship Team · Praise & Adoration · 28 min',
+    category: 'Worship',
+    ctaLabel: 'Listen / Watch',
+    href: 'https://www.youtube.com',
   },
   {
-    title: 'Steadfast Compassion in Outreach',
-    scripture: 'Matthew 9:35–38',
-    speaker: 'Bro. Daniel Jayawardena',
-    date: 'Nov 15, 2026',
+    id: 'shepherding-families',
+    image: '/images/pastors.jpg',
+    alt: 'Leadership message: Shepherding with Grace',
+    meta: 'Nov 15, 2026 · Teaching',
+    title: 'Shepherding Families in Grace',
+    details: 'Pastors & Leaders Series · 36 min',
+    category: 'Video Teaching',
+    ctaLabel: 'Watch Video',
+    href: 'https://www.youtube.com',
+  },
+];
+
+const PHOTO_HIGHLIGHTS = [
+  {
+    src: '/images/thanksgiving-youth.jpg',
+    alt: "Children's Sunday school class",
+    caption: 'Children’s Ministry Sunday Class',
+  },
+  {
+    src: '/images/courtyard.jpg',
+    alt: 'Youth fellowship evening',
+    caption: 'Friday Youth Fellowship',
+  },
+  {
+    src: '/images/meal-outreach.jpg',
+    alt: 'Community outreach meal distribution',
+    caption: 'Community Outreach & Bibles',
   },
 ];
 
 export default function MediaPage() {
   return (
     <>
-      <PageHeader
-        eyebrow="Media"
-        title="Sermons, Worship & Ministry Highlights"
-        description="Watch recent messages, worship sessions, and outreach highlights from Beracah Christian Ministry."
-      />
-
-      <section className="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
-          {SERMONS.map((sermon) => (
-            <article
-              key={sermon.title}
-              className="bg-surface-card border border-outline rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-md"
-            >
-              <div className="flex flex-col gap-gutter-xs">
-                <span className="font-mono text-mono-md text-secondary">{sermon.date}</span>
-                <h2 className="font-headline text-title-lg text-on-surface">{sermon.title}</h2>
-                <p className="font-body text-body-sm text-primary">{sermon.scripture}</p>
-                <p className="font-body text-body-sm text-on-surface-muted">{sermon.speaker}</p>
-              </div>
+      {/* 1. Featured Sermon / Message Hero */}
+      <section className="bg-surface-card border-b border-outline">
+        <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <div className="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
+              Latest Message · Isaiah 40 Series
+            </span>
+            <h1 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Sermons, Worship &amp; Media
+            </h1>
+            <p className="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
+              Watch Sunday messages, listen to live worship recordings, and browse photo highlights from Beracah Prayer House.
+            </p>
+            <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
               <a
                 href="https://www.youtube.com"
                 target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary hover:underline"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors"
               >
-                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                  play_circle
+                <span className="material-symbols-outlined text-title-md text-accent" aria-hidden="true">
+                  smart_display
                 </span>
                 <span>Watch on YouTube</span>
               </a>
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-surface-card text-primary border border-outline font-label text-label-lg hover:bg-surface-low transition-colors"
+              >
+                <span className="material-symbols-outlined text-title-md" aria-hidden="true">
+                  public
+                </span>
+                <span>Follow on Facebook</span>
+              </a>
+            </div>
+          </div>
+          <div className="lg:col-span-6">
+            <div className="rounded-lg overflow-hidden border border-outline relative">
+              <img
+                src="/images/hero-sanctuary.jpg"
+                alt="Pastor Samuel Perera preaching from an open Bible"
+                className="w-full aspect-video object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. Sermons / Worship / Videos Grid */}
+      <section className="max-w-7xl mx-auto px-page-margin py-section">
+        <div className="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-xl">
+          <div className="flex flex-col gap-gutter-xs">
+            <span className="font-label text-label-md text-secondary">Archive</span>
+            <h2 className="font-headline text-headline-lg text-on-surface">
+              Messages &amp; Worship Videos
+            </h2>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          {MEDIA_VIDEOS.map((video) => (
+            <article
+              key={video.id}
+              className="bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col justify-between"
+            >
+              <div>
+                <img
+                  src={video.image}
+                  alt={video.alt}
+                  className="w-full aspect-video object-cover"
+                />
+                <div className="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span className="font-mono text-mono-md text-secondary">{video.meta}</span>
+                  <h3 className="font-headline text-title-lg text-on-surface">{video.title}</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">{video.details}</p>
+                </div>
+              </div>
+              <footer className="px-gutter-lg py-gutter-md border-t border-outline flex items-center justify-between">
+                <span className="font-label text-label-md text-on-surface-muted">
+                  {video.category}
+                </span>
+                <a
+                  href={video.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-label text-label-md text-primary hover:underline"
+                >
+                  {video.ctaLabel}
+                </a>
+              </footer>
             </article>
           ))}
         </div>
+      </section>
 
-        <div className="bg-surface-card border border-outline rounded-md p-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
-          <div>
-            <h2 className="font-headline text-title-lg text-on-surface">Follow Our Official Channels</h2>
-            <p className="font-body text-body-md text-on-surface-muted">
-              Stream live Sunday services and revival meetings on YouTube and Facebook.
-            </p>
+      {/* 3. Photo Highlights */}
+      <section className="bg-surface-low border-t border-outline py-section">
+        <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+          <div className="flex flex-col gap-gutter-xs">
+            <span className="font-label text-label-md text-secondary">Gallery</span>
+            <h2 className="font-headline text-headline-lg text-on-surface">
+              Ministry Photo Highlights
+            </h2>
           </div>
-          <div className="flex items-center gap-gutter-md">
-            <a
-              href="https://www.youtube.com"
-              target="_blank"
-              rel="noreferrer"
-              className="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover"
-            >
-              YouTube
-            </a>
-            <a
-              href="https://www.facebook.com"
-              target="_blank"
-              rel="noreferrer"
-              className="px-4 py-2 rounded bg-surface-low text-primary font-label text-label-md hover:bg-outline"
-            >
-              Facebook
-            </a>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            {PHOTO_HIGHLIGHTS.map((photo) => (
+              <figure
+                key={photo.caption}
+                className="bg-surface-card border border-outline rounded-md overflow-hidden"
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  className="w-full aspect-video object-cover"
+                />
+                <figcaption className="p-gutter-md font-body text-body-sm text-on-surface-muted">
+                  {photo.caption}
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>
