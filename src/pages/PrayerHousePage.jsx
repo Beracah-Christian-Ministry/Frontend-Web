@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { CONTACT_INFO } from '../data/ministryData';
 
 const SERVICE_TIMES = [
   {
@@ -137,7 +138,7 @@ export default function PrayerHousePage() {
                 <h2 className="font-headline text-headline-lg text-on-surface">Location &amp; Map</h2>
               </div>
               <a
-                href="https://maps.google.com/?q=42+Temple+Road+Nawala+Colombo"
+                href={CONTACT_INFO.mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-label text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs"
@@ -160,10 +161,10 @@ export default function PrayerHousePage() {
                     Beracah Prayer House
                   </span>
                   <span className="font-body text-body-sm text-on-surface-muted">
-                    42 Temple Road, Nawala, Colombo 10107
+                    {CONTACT_INFO.address}
                   </span>
                   <span className="font-mono text-mono-md text-primary">
-                    2 min walk from Nawala Junction
+                    Pubudugama · Uswetakeiyawa
                   </span>
                 </div>
               </div>
@@ -200,7 +201,7 @@ export default function PrayerHousePage() {
                   <div className="flex flex-col gap-gutter-xs">
                     <span className="font-label text-label-md text-on-surface">Sanctuary Address</span>
                     <p className="font-body text-body-md text-on-surface-muted">
-                      42 Temple Road, Nawala, Colombo 10107
+                      {CONTACT_INFO.address}
                     </p>
                   </div>
                 </div>
@@ -213,7 +214,7 @@ export default function PrayerHousePage() {
                   <div className="flex flex-col gap-gutter-xs">
                     <span className="font-label text-label-md text-on-surface">Phone &amp; WhatsApp</span>
                     <p className="font-mono text-mono-md text-on-surface-muted">
-                      +94 11 284 5190 · +94 77 412 8890
+                      {CONTACT_INFO.phone} · {CONTACT_INFO.whatsapp}
                     </p>
                   </div>
                 </div>
@@ -226,13 +227,13 @@ export default function PrayerHousePage() {
                   <div className="flex flex-col gap-gutter-xs">
                     <span className="font-label text-label-md text-on-surface">Email</span>
                     <p className="font-body text-body-md text-on-surface-muted">
-                      prayer@beracahministry.org
+                      {CONTACT_INFO.email}
                     </p>
                   </div>
                 </div>
               </div>
               <a
-                href="https://wa.me/94774128890"
+                href={CONTACT_INFO.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors"

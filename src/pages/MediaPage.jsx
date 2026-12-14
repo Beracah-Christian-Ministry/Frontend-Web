@@ -1,3 +1,5 @@
+import { CONTACT_INFO } from '../data/ministryData';
+
 const MEDIA_VIDEOS = [
   {
     id: 'renewed-strength',
@@ -8,7 +10,7 @@ const MEDIA_VIDEOS = [
     details: 'Ps. Samuel Perera · Isaiah 40:28–31 · 42 min',
     category: 'Sunday Message',
     ctaLabel: 'Watch Video',
-    href: 'https://www.youtube.com',
+    href: CONTACT_INFO.youtubeUrl,
   },
   {
     id: 'sanctuary-worship',
@@ -19,7 +21,7 @@ const MEDIA_VIDEOS = [
     details: 'Beracah Worship Team · Praise & Adoration · 28 min',
     category: 'Worship',
     ctaLabel: 'Listen / Watch',
-    href: 'https://www.youtube.com',
+    href: CONTACT_INFO.youtubeUrl,
   },
   {
     id: 'shepherding-families',
@@ -30,7 +32,7 @@ const MEDIA_VIDEOS = [
     details: 'Pastors & Leaders Series · 36 min',
     category: 'Video Teaching',
     ctaLabel: 'Watch Video',
-    href: 'https://www.youtube.com',
+    href: CONTACT_INFO.youtubeUrl,
   },
 ];
 
@@ -70,7 +72,7 @@ export default function MediaPage() {
             </p>
             <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
               <a
-                href="https://www.youtube.com"
+                href={CONTACT_INFO.youtubeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors"
@@ -81,7 +83,7 @@ export default function MediaPage() {
                 <span>Watch on YouTube</span>
               </a>
               <a
-                href="https://www.facebook.com"
+                href={CONTACT_INFO.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-surface-card text-primary border border-outline font-label text-label-lg hover:bg-surface-low transition-colors"

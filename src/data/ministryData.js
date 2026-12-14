@@ -141,10 +141,15 @@ export const MINISTRIES = [
 ];
 
 export const CONTACT_INFO = {
-  address: '42 Temple Road, Nawala, Colombo, Sri Lanka',
-  phone: '+94 11 284 5190',
-  whatsapp: '+94 77 450 8290',
-  email: 'info@beracahministry.org',
+  address: '721/I/1/B, 28th Lane, Pubudugama, Uswetakeiyawa, Sri Lanka, 11328',
+  phone: '+94 11 571 9440',
+  whatsapp: '+94 72 854 8837',
+  whatsappUrl: 'https://wa.me/94728548837',
+  email: 'info@beracahcm.org',
+  mapsUrl: 'https://maps.app.goo.gl/SKfjyDa8v9D9WebY9?g_st=ic',
+  facebookUrl: 'https://www.facebook.com/share/1JTofsnSTe/?mibextid=wwXIfr',
+  instagramUrl: 'https://www.instagram.com/beracahchristianministry?bqrl=MXZuN3EyMTNkYTd6bg==',
+  youtubeUrl: 'https://youtube.com/@berachahchristianministry4733?si=90bzwgKSe6KFIwWA',
   serviceTimes: [
     { day: 'Sunday Worship Service', time: '9:00 AM – 11:30 AM' },
     { day: 'Wednesday Midweek Prayer', time: '6:30 PM – 8:00 PM' },
