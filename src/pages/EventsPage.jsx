@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
 
 const EVENT_FILTERS = [
   { id: 'all', label: 'All Events' },
@@ -68,7 +69,7 @@ export default function EventsPage() {
       {/* 1. Featured Conference / Highlight Banner */}
       <section className="bg-surface-card border-b border-outline">
         <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
-          <div className="lg:col-span-6 flex flex-col gap-gutter-md">
+          <Reveal className="lg:col-span-6 flex flex-col gap-gutter-md">
             <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
               Featured Conference · Jan 2027
             </span>
@@ -92,8 +93,8 @@ export default function EventsPage() {
                 View Service Schedule
               </Link>
             </div>
-          </div>
-          <div className="lg:col-span-6">
+          </Reveal>
+          <Reveal delay={0.1} className="lg:col-span-6">
             <div className="rounded-lg overflow-hidden border border-outline">
               <img
                 src="/images/thanksgiving-youth.jpg"
@@ -101,7 +102,7 @@ export default function EventsPage() {
                 className="w-full aspect-video object-cover"
               />
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
@@ -134,12 +135,10 @@ export default function EventsPage() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
           {visibleEvents.map((event) => (
-            <article
-              key={event.id}
-              className="bg-surface-card border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md"
-            >
+            <StaggerItem key={event.id} className="h-full">
+              <article className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md transition-shadow hover:shadow-md">
               <div className="w-16 py-gutter-sm rounded bg-primary-tint text-primary flex flex-col items-center justify-center shrink-0">
                 <span className="font-label text-label-sm">{event.month}</span>
                 <span className="font-headline text-headline-md leading-none tabular-nums">
@@ -156,9 +155,10 @@ export default function EventsPage() {
                 <h2 className="font-headline text-title-lg text-on-surface">{event.title}</h2>
                 <p className="font-body text-body-sm text-on-surface-muted">{event.description}</p>
               </div>
-            </article>
+              </article>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGrid>
       </section>
     </>
   );

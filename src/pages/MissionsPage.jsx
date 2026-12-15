@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
 
 const OUTREACH_PILLARS = [
   {
@@ -40,7 +41,7 @@ export default function MissionsPage() {
       {/* 1. Missions Hero */}
       <section className="bg-surface-card border-b border-outline">
         <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
-          <div className="lg:col-span-6 flex flex-col gap-gutter-md">
+          <Reveal className="lg:col-span-6 flex flex-col gap-gutter-md">
             <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
               Missions &amp; Outreach
             </span>
@@ -64,8 +65,8 @@ export default function MissionsPage() {
                 Join an Outreach Team
               </Link>
             </div>
-          </div>
-          <div className="lg:col-span-6">
+          </Reveal>
+          <Reveal delay={0.1} className="lg:col-span-6">
             <div className="rounded-lg overflow-hidden border border-outline">
               <img
                 src="/images/meal-outreach.jpg"
@@ -73,20 +74,19 @@ export default function MissionsPage() {
                 className="w-full aspect-video object-cover"
               />
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       {/* 2. Five Core Outreach Pillars */}
       <section className="max-w-7xl mx-auto px-page-margin py-section">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
           {OUTREACH_PILLARS.map((pillar) => (
-            <article
+            <StaggerItem
               key={pillar.title}
-              className={`bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm${
-                pillar.spanTwo ? ' md:col-span-2 lg:col-span-2' : ''
-              }`}
+              className={`h-full${pillar.spanTwo ? ' md:col-span-2 lg:col-span-2' : ''}`}
             >
+              <article className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm transition-shadow hover:shadow-md">
               <span className="inline-flex items-center justify-center w-11 h-11 rounded bg-primary-tint text-primary">
                 <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
                   {pillar.icon}
@@ -94,9 +94,10 @@ export default function MissionsPage() {
               </span>
               <h2 className="font-headline text-title-lg text-on-surface">{pillar.title}</h2>
               <p className="font-body text-body-md text-on-surface-muted">{pillar.description}</p>
-            </article>
+              </article>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGrid>
       </section>
     </>
   );

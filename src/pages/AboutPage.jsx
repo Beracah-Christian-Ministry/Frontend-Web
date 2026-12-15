@@ -1,3 +1,5 @@
+import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
+
 const BELIEFS = [
   {
     icon: 'menu_book',
@@ -58,7 +60,7 @@ export default function AboutPage() {
       {/* 1. About Beracah Christian Ministry Hero */}
       <section className="bg-surface-card border-b border-outline">
         <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
-          <div className="lg:col-span-7 flex flex-col gap-gutter-md">
+          <Reveal className="lg:col-span-7 flex flex-col gap-gutter-md">
             <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
               About Beracah Christian Ministry
             </span>
@@ -68,8 +70,8 @@ export default function AboutPage() {
             <p className="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
               Founded as a house of prayer and biblical fellowship, Beracah Christian Ministry exists to glorify God, strengthen families in Scripture, and bring the hope of Jesus Christ to communities across our nation.
             </p>
-          </div>
-          <div className="lg:col-span-5">
+          </Reveal>
+          <Reveal delay={0.1} className="lg:col-span-5">
             <div className="rounded-lg overflow-hidden border border-outline">
               <img
                 src="/images/courtyard.jpg"
@@ -77,7 +79,7 @@ export default function AboutPage() {
                 className="w-full aspect-video object-cover"
               />
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
@@ -124,20 +126,19 @@ export default function AboutPage() {
             <h2 className="font-headline text-headline-lg text-on-surface">Our Core Beliefs</h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
             {BELIEFS.map((belief) => (
-              <article
-                key={belief.title}
-                className="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm"
-              >
-                <span className="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">
-                  {belief.icon}
-                </span>
-                <h3 className="font-headline text-title-lg text-on-surface">{belief.title}</h3>
-                <p className="font-body text-body-sm text-on-surface-muted">{belief.description}</p>
-              </article>
+              <StaggerItem key={belief.title} className="h-full">
+                <article className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span className="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">
+                    {belief.icon}
+                  </span>
+                  <h3 className="font-headline text-title-lg text-on-surface">{belief.title}</h3>
+                  <p className="font-body text-body-sm text-on-surface-muted">{belief.description}</p>
+                </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGrid>
         </div>
       </section>
 

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { CONTACT_INFO } from '../data/ministryData';
+import { Reveal } from '../components/common/Reveal';
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -45,7 +46,7 @@ export default function ContactPage() {
       <section className="max-w-7xl mx-auto px-page-margin py-section">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
           {/* Left: Contact Details & Social Media */}
-          <div className="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <Reveal className="lg:col-span-5 flex flex-col gap-gutter-lg">
             <article className="bg-surface-card border border-outline rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
               <div className="flex items-start gap-gutter-md">
                 <span className="inline-flex items-center justify-center w-10 h-10 rounded bg-primary-tint text-primary shrink-0">
@@ -174,10 +175,10 @@ export default function ContactPage() {
                 Get Directions
               </a>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right: Contact / Prayer Request Form */}
-          <div className="lg:col-span-7 bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+          <Reveal delay={0.1} className="lg:col-span-7 bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
             <div className="flex flex-col gap-gutter-xs">
               <h2 className="font-headline text-headline-md text-on-surface">
                 Send a Message or Prayer Request
@@ -254,7 +255,7 @@ export default function ContactPage() {
                 Send Message
               </button>
             </form>
-          </div>
+          </Reveal>
         </div>
       </section>
     </>

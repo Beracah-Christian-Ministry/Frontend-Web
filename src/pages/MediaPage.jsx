@@ -1,4 +1,5 @@
 import { CONTACT_INFO } from '../data/ministryData';
+import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
 
 const MEDIA_VIDEOS = [
   {
@@ -60,7 +61,7 @@ export default function MediaPage() {
       {/* 1. Featured Sermon / Message Hero */}
       <section className="bg-surface-card border-b border-outline">
         <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
-          <div className="lg:col-span-6 flex flex-col gap-gutter-md">
+          <Reveal className="lg:col-span-6 flex flex-col gap-gutter-md">
             <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
               Latest Message · Isaiah 40 Series
             </span>
@@ -94,8 +95,8 @@ export default function MediaPage() {
                 <span>Follow on Facebook</span>
               </a>
             </div>
-          </div>
-          <div className="lg:col-span-6">
+          </Reveal>
+          <Reveal delay={0.1} className="lg:col-span-6">
             <div className="rounded-lg overflow-hidden border border-outline relative">
               <img
                 src="/images/hero-sanctuary.jpg"
@@ -103,7 +104,7 @@ export default function MediaPage() {
                 className="w-full aspect-video object-cover"
               />
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
@@ -118,12 +119,10 @@ export default function MediaPage() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
           {MEDIA_VIDEOS.map((video) => (
-            <article
-              key={video.id}
-              className="bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col justify-between"
-            >
+            <StaggerItem key={video.id} className="h-full">
+              <article className="h-full bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col justify-between transition-shadow hover:shadow-md">
               <div>
                 <img
                   src={video.image}
@@ -149,9 +148,10 @@ export default function MediaPage() {
                   {video.ctaLabel}
                 </a>
               </footer>
-            </article>
+              </article>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGrid>
       </section>
 
       {/* 3. Photo Highlights */}

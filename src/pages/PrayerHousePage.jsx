@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { CONTACT_INFO } from '../data/ministryData';
+import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
 
 const SERVICE_TIMES = [
   {
@@ -55,7 +56,7 @@ export default function PrayerHousePage() {
       {/* 1. Prayer House Information Hero */}
       <section className="bg-surface-card border-b border-outline">
         <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
-          <div className="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <Reveal className="lg:col-span-6 flex flex-col gap-gutter-lg">
             <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
               Sanctuary &amp; Worship Center
             </span>
@@ -79,8 +80,8 @@ export default function PrayerHousePage() {
                 Submit Prayer Request
               </Link>
             </div>
-          </div>
-          <div className="lg:col-span-6">
+          </Reveal>
+          <Reveal delay={0.1} className="lg:col-span-6">
             <div className="rounded-lg overflow-hidden border border-outline">
               <img
                 src="/images/courtyard.jpg"
@@ -88,7 +89,7 @@ export default function PrayerHousePage() {
                 className="w-full aspect-video object-cover"
               />
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
@@ -102,12 +103,10 @@ export default function PrayerHousePage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
             {SERVICE_TIMES.map((service) => (
-              <article
-                key={service.title}
-                className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md"
-              >
+              <StaggerItem key={service.title} className="h-full">
+                <article className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md transition-shadow hover:shadow-md">
                 <header className="flex flex-col gap-gutter-xs">
                   <div className="flex items-center justify-between gap-gutter-sm">
                     <span className="font-mono text-mono-md text-secondary">{service.schedule}</span>
@@ -122,9 +121,10 @@ export default function PrayerHousePage() {
                   <span className="font-body text-body-sm text-on-surface-muted">{service.hours}</span>
                   <span className="font-label text-label-md text-primary">{service.location}</span>
                 </footer>
-              </article>
+                </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGrid>
         </div>
       </section>
 

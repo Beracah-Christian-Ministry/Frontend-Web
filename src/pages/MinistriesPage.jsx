@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
 
 const FILTER_OPTIONS = [
   { id: 'all', label: 'All Ministries (7)' },
@@ -165,12 +166,10 @@ export default function MinistriesPage() {
       {/* Row 1: Photo-Led Core Ministries */}
       {visibleCore.length > 0 && (
         <section className="max-w-7xl mx-auto px-page-margin py-section">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
             {visibleCore.map((ministry) => (
-              <article
-                key={ministry.id}
-                className="h-full bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col justify-between"
-              >
+              <StaggerItem key={ministry.id} className="h-full">
+                <article className="h-full bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col justify-between transition-shadow hover:shadow-md">
                 <div>
                   <img
                     src={ministry.image}
@@ -194,21 +193,20 @@ export default function MinistriesPage() {
                     {ministry.ctaLabel}
                   </Link>
                 </footer>
-              </article>
+                </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGrid>
         </section>
       )}
 
       {/* Row 2: Prayer, Evangelism, Leadership & Missions (2x2 Grid) */}
       {visibleSpecialized.length > 0 && (
         <section className="bg-surface-low border-y border-outline py-section">
-          <div className="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <StaggerGrid className="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
             {visibleSpecialized.map((ministry) => (
-              <article
-                key={ministry.id}
-                className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md"
-              >
+              <StaggerItem key={ministry.id} className="h-full">
+                <article className="h-full bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md transition-shadow hover:shadow-md">
                 <div className="flex flex-col gap-gutter-sm">
                   <header className="flex items-start justify-between gap-gutter-md">
                     <div className="flex items-center gap-gutter-md">
@@ -234,9 +232,10 @@ export default function MinistriesPage() {
                     {ministry.ctaLabel}
                   </Link>
                 </footer>
-              </article>
+                </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGrid>
         </section>
       )}
     </>
