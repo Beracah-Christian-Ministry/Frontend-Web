@@ -124,7 +124,7 @@ export default function MinistriesPage() {
       {/* Page Header & Filter Bar */}
       <section className="bg-surface-card border-b border-outline">
         <div className="max-w-7xl mx-auto px-page-margin py-section">
-          <div className="flex flex-col gap-gutter-md max-w-3xl">
+          <Reveal className="flex flex-col gap-gutter-md max-w-3xl">
             <span className="inline-flex items-center self-start px-3 py-1 rounded bg-primary-tint text-primary font-label text-label-md">
               Serving Together · 7 Ministry Groups
             </span>
@@ -134,7 +134,7 @@ export default function MinistriesPage() {
             <p className="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
               Every member of the body of Christ has a calling. Explore our seven ministry departments—from Sunday worship and 24/7 prayer to children, youth, regional pastors, and missions.
             </p>
-          </div>
+          </Reveal>
 
           <div
             className="flex flex-wrap items-center gap-gutter-sm pt-gutter-lg"

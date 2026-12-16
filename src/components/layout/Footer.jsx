@@ -9,11 +9,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
         <div className="md:col-span-4 flex flex-col gap-gutter-sm">
           <div className="flex items-center gap-gutter-sm">
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-card text-primary">
-              <span className="material-symbols-outlined text-title-md" aria-hidden="true">
-                church
-              </span>
-            </span>
+            <img
+              src="/images/logo.jpg"
+              alt="Beracah Christian Ministry logo"
+              className="w-10 h-10 rounded object-contain bg-white p-0.5 shrink-0"
+            />
             <span className="font-headline text-title-lg text-on-primary">Beracah Christian Ministry</span>
           </div>
           <p className="font-body text-body-sm text-surface-low max-w-xs">

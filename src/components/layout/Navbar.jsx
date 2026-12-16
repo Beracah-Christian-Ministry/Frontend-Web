@@ -12,11 +12,11 @@ export default function Navbar() {
           to="/"
           className="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
         >
-          <span className="inline-flex items-center justify-center w-10 h-10 rounded bg-primary text-on-primary">
-            <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
-              church
-            </span>
-          </span>
+          <img
+            src="/images/logo.jpg"
+            alt="Beracah Christian Ministry logo"
+            className="w-11 h-11 rounded object-contain bg-white p-0.5 border border-outline shrink-0"
+          />
           <div className="flex flex-col">
             <span className="font-headline text-title-md text-on-surface leading-tight">Beracah</span>
             <span className="font-body text-label-sm text-on-surface-muted">Christian Ministry</span>
