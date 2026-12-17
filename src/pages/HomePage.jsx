@@ -62,8 +62,11 @@ export default function HomePage() {
             <span className="w-8 h-0.5 bg-accent" aria-hidden="true"></span>
           </div>
           <blockquote className="font-serif italic text-serif-quote text-on-primary text-balance">
-            “But those who hope in the Lord will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.”
+            “But those who hope in the LORD will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.”
           </blockquote>
+          <cite className="not-italic font-label text-label-md text-accent tracking-wider">
+            Isaiah 40 : 31
+          </cite>
         </div>
       </section>
 
