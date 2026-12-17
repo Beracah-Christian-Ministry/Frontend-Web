@@ -195,7 +195,47 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Institutional Connect & Prayer House Invitation */}
+      {/* 4. Vision, Mission & Leadership */}
+      <section className="bg-surface-low border-y border-outline py-section">
+        <div className="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <Reveal className="lg:col-span-4 bg-primary text-on-primary rounded-lg p-gutter-xl flex flex-col gap-gutter-sm">
+            <span className="font-label text-label-md text-accent">OUR VISION</span>
+            <h2 className="font-headline text-headline-md text-on-primary">
+              Transformed by the Gospel
+            </h2>
+            <p className="font-body text-body-sm text-surface-low">
+              To see individuals, families, and churches transformed by the Gospel of Jesus Christ, established in faith, strengthened through prayer, and equipped for Christian service.
+            </p>
+          </Reveal>
+
+          <Reveal delay={0.08} className="lg:col-span-4 bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col gap-gutter-sm">
+            <span className="font-label text-label-md text-secondary">OUR MISSION</span>
+            <h2 className="font-headline text-headline-md text-on-surface">
+              Worship, Teaching &amp; Outreach
+            </h2>
+            <p className="font-body text-body-sm text-on-surface-muted">
+              To glorify God through Christ-centered worship, biblical teaching, prayer and intercession, leadership development, evangelism, missions, and compassionate community outreach.
+            </p>
+          </Reveal>
+
+          <Reveal delay={0.16} className="lg:col-span-4 bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+            <div className="flex flex-col gap-gutter-sm">
+              <span className="font-label text-label-md text-secondary">LEADERSHIP</span>
+              <h2 className="font-headline text-headline-md text-on-surface">
+                Rev. Dr. Johnson Udayakumar
+              </h2>
+              <p className="font-body text-body-sm text-on-surface-muted">
+                Senior Pastor / Ministry Leadership — guiding Beracah Christian Ministry in prayer, biblical teaching, and leadership development.
+              </p>
+            </div>
+            <Link to="/leadership" className="font-label text-label-md text-primary hover:underline">
+              View Leadership Profile →
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* 5. Institutional Connect & Prayer House Invitation */}
       <section className="max-w-7xl mx-auto px-page-margin pb-section-lg">
         <div className="bg-surface-card border border-outline rounded-lg p-gutter-xl md:p-section flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-xl">
           <div className="flex flex-col gap-gutter-sm max-w-2xl">
