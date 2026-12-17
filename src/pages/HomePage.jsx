@@ -46,43 +46,6 @@ export default function HomePage() {
                   <span>Connect With Us</span>
                 </Link>
               </div>
-
-              {/* Key Ministry Pillars */}
-              <div className="pt-gutter-lg border-t border-white/20 grid grid-cols-3 gap-gutter-md">
-                <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-headline text-headline-md text-accent tabular-nums">7</span>
-                  <span className="font-body text-body-sm text-surface-low">Active Ministries</span>
-                </div>
-                <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-headline text-headline-md text-accent tabular-nums">3</span>
-                  <span className="font-body text-body-sm text-surface-low">Weekly Gatherings</span>
-                </div>
-                <div className="flex flex-col gap-gutter-xs">
-                  <span className="font-headline text-headline-md text-accent tabular-nums">24/7</span>
-                  <span className="font-body text-body-sm text-surface-low">Prayer Intercession</span>
-                </div>
-              </div>
-            </Reveal>
-
-            <Reveal x={24} y={0} delay={0.15} className="lg:col-span-5">
-              <div className="bg-surface-card/95 backdrop-blur-md border border-outline rounded-md p-gutter-md flex items-center justify-between gap-gutter-md shadow-lg">
-                <div className="flex items-center gap-gutter-md">
-                  <span className="inline-flex items-center justify-center w-10 h-10 rounded bg-primary-tint text-primary shrink-0">
-                    <span className="material-symbols-outlined text-title-lg" aria-hidden="true">
-                      event
-                    </span>
-                  </span>
-                  <div className="flex flex-col">
-                    <span className="font-label text-label-md text-on-surface">Next Worship Service</span>
-                    <span className="font-mono text-mono-md text-on-surface-muted">
-                      Sunday · 9:00 AM · Main Sanctuary
-                    </span>
-                  </div>
-                </div>
-                <Link to="/prayer-house" className="font-label text-label-md text-primary hover:underline shrink-0">
-                  Directions
-                </Link>
-              </div>
             </Reveal>
           </div>
         </div>
