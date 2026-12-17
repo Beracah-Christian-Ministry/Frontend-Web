@@ -7,6 +7,7 @@ export default function ContactPage() {
     name: '',
     phone: '',
     email: '',
+    subject: '',
     message: '',
   });
   const [submitted, setSubmitted] = useState(false);
@@ -20,7 +21,7 @@ export default function ContactPage() {
     e.preventDefault();
     if (!formData.name.trim() || !formData.message.trim()) return;
     setSubmitted(true);
-    setFormData({ name: '', phone: '', email: '', message: '' });
+    setFormData({ name: '', phone: '', email: '', subject: '', message: '' });
   };
 
   return (
@@ -207,7 +208,7 @@ export default function ContactPage() {
                     required
                     value={formData.name}
                     onChange={handleChange}
-                    placeholder="Nimal Fernando"
+                    placeholder="Your full name"
                     className="rounded border border-outline bg-surface px-3 py-2 text-on-surface font-body text-body-md focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                   />
                 </label>
@@ -230,7 +231,18 @@ export default function ContactPage() {
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
-                  placeholder="nimal@example.org"
+                  placeholder="you@domain.com"
+                  className="rounded border border-outline bg-surface px-3 py-2 text-on-surface font-body text-body-md focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+                />
+              </label>
+              <label className="flex flex-col gap-gutter-xs">
+                <span className="font-label text-label-md text-on-surface">Subject</span>
+                <input
+                  type="text"
+                  name="subject"
+                  value={formData.subject}
+                  onChange={handleChange}
+                  placeholder="How can we help you?"
                   className="rounded border border-outline bg-surface px-3 py-2 text-on-surface font-body text-body-md focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
                 />
               </label>

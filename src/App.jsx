@@ -11,6 +11,11 @@ import MediaPage from './pages/MediaPage';
 import MissionsPage from './pages/MissionsPage';
 import GivePage from './pages/GivePage';
 import ContactPage from './pages/ContactPage';
+import LeadershipPage from './pages/LeadershipPage';
+import StatementOfFaithPage from './pages/StatementOfFaithPage';
+import PrayerRequestPage from './pages/PrayerRequestPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import TermsPage from './pages/TermsPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -36,6 +41,11 @@ export default function App() {
           <Route path="missions" element={<MissionsPage />} />
           <Route path="give" element={<GivePage />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="leadership" element={<LeadershipPage />} />
+          <Route path="statement-of-faith" element={<StatementOfFaithPage />} />
+          <Route path="prayer-request" element={<PrayerRequestPage />} />
+          <Route path="privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="terms" element={<TermsPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

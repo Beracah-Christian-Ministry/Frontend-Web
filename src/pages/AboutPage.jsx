@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
 
 const BELIEFS = [
@@ -97,7 +98,7 @@ export default function AboutPage() {
               A Spirit-Led Church Renewed in Strength
             </h2>
             <p className="font-body text-body-lg text-surface-low text-pretty">
-              To see individuals, families, and regional churches transformed by the Gospel—standing firm in prayer and soaring in renewed strength as promised in Isaiah 40:31.
+              To see individuals, families, and churches transformed by the Gospel of Jesus Christ, established in faith, strengthened through prayer, and equipped for Christian service.
             </p>
           </article>
 
@@ -112,7 +113,7 @@ export default function AboutPage() {
               Equipping Believers &amp; Reaching Communities
             </h2>
             <p className="font-body text-body-lg text-on-surface-muted text-pretty">
-              We cultivate Christ-centered worship, teach the whole counsel of Scripture, mentor pastors and youth, and extend compassionate relief and Bible distribution to underserved communities.
+              To glorify God through Christ-centered worship, biblical teaching, prayer and intercession, leadership development, evangelism, missions, and compassionate community outreach.
             </p>
           </article>
         </div>
@@ -121,9 +122,14 @@ export default function AboutPage() {
       {/* 3. Our Beliefs */}
       <section className="bg-surface-low border-y border-outline py-section">
         <div className="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
-          <div className="flex flex-col gap-gutter-xs max-w-2xl">
-            <span className="font-label text-label-md text-secondary">Statement of Faith</span>
-            <h2 className="font-headline text-headline-lg text-on-surface">Our Core Beliefs</h2>
+          <div className="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div className="flex flex-col gap-gutter-xs max-w-2xl">
+              <span className="font-label text-label-md text-secondary">Statement of Faith</span>
+              <h2 className="font-headline text-headline-lg text-on-surface">Our Core Beliefs</h2>
+            </div>
+            <Link to="/statement-of-faith" className="font-label text-label-lg text-primary hover:underline">
+              Read Full Statement of Faith
+            </Link>
           </div>
 
           <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
@@ -152,20 +158,29 @@ export default function AboutPage() {
               <h2 className="font-headline text-headline-lg text-on-surface">Ministry Leadership</h2>
             </div>
 
-            <article className="bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col">
-              <img
-                src="/images/pastors.jpg"
-                alt="Senior Pastor Samuel Perera and Mrs. Roshani Perera"
-                className="w-full aspect-[4/3] object-cover"
-              />
-              <div className="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span className="font-mono text-mono-md text-secondary">Founding &amp; Senior Pastors</span>
-                <h3 className="font-headline text-headline-md text-on-surface">
-                  Ps. Samuel &amp; Roshani Perera
-                </h3>
-                <p className="font-body text-body-md text-on-surface-muted">
-                  Serving together in pastoral ministry for over eighteen years, Pastor Samuel and Roshani lead Beracah Prayer House with a deep burden for intercession, family restoration, and mentoring rural pastors.
-                </p>
+            <article className="bg-surface-card border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+              <div className="flex items-center gap-gutter-md">
+                <span className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary-tint text-primary shrink-0">
+                  <span className="material-symbols-outlined text-headline-md" aria-hidden="true">
+                    person
+                  </span>
+                </span>
+                <div className="flex flex-col gap-gutter-xs">
+                  <span className="font-mono text-mono-md text-secondary">
+                    Senior Pastor / Ministry Leadership
+                  </span>
+                  <h3 className="font-headline text-headline-md text-on-surface">
+                    Rev. Dr. Johnson Udayakumar
+                  </h3>
+                </div>
+              </div>
+              <p className="font-body text-body-md text-on-surface-muted">
+                Leading Beracah Christian Ministry with a commitment to prayer, sound biblical teaching, leadership development, and compassionate outreach across Sri Lanka and beyond.
+              </p>
+              <div className="pt-gutter-sm border-t border-outline">
+                <Link to="/leadership" className="font-label text-label-lg text-primary hover:underline">
+                  View Leadership Profile
+                </Link>
               </div>
             </article>
           </div>
@@ -177,21 +192,16 @@ export default function AboutPage() {
               <h2 className="font-headline text-headline-lg text-on-surface">Ministry History</h2>
             </div>
 
-            <div className="flex flex-col gap-gutter-md">
-              {HISTORY_TIMELINE.map((item) => (
-                <div
-                  key={item.year}
-                  className="bg-surface-card border border-outline rounded-md p-gutter-lg flex items-start gap-gutter-md"
-                >
-                  <span className="px-3 py-1 rounded bg-primary-tint text-primary font-mono text-mono-md shrink-0">
-                    {item.year}
-                  </span>
-                  <div className="flex flex-col gap-gutter-xs">
-                    <h3 className="font-headline text-title-lg text-on-surface">{item.title}</h3>
-                    <p className="font-body text-body-sm text-on-surface-muted">{item.description}</p>
-                  </div>
-                </div>
-              ))}
+            <div className="bg-surface-card border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-sm">
+              <span className="font-label text-label-md text-secondary">
+                Official Ministry Record
+              </span>
+              <h3 className="font-headline text-title-lg text-on-surface">
+                Rooted in Prayer &amp; Biblical Fellowship
+              </h3>
+              <p className="font-body text-body-md text-on-surface-muted">
+                Verified ministry history, founding milestones, and regional outreach records will be published here upon confirmation by Beracah Christian Ministry leadership.
+              </p>
             </div>
           </div>
         </div>

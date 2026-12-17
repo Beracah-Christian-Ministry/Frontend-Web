@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { LATEST_ACTIVITIES, UPCOMING_EVENTS } from '../data/ministryData';
-import { Reveal, StaggerGrid, StaggerItem } from '../components/common/Reveal';
+import { Reveal } from '../components/common/Reveal';
 
 export default function HomePage() {
   return (
@@ -29,21 +29,21 @@ export default function HomePage() {
               </h1>
 
               <p className="font-body text-body-lg text-surface-low max-w-prose text-pretty">
-                Welcome to Beracah Christian Ministry. We are a Christ-centered church and prayer house committed to biblical teaching, faithful intercession, and compassionate outreach to families across our community.
+                Advancing the Gospel of Jesus Christ through prayer, worship, biblical teaching, leadership development, and compassionate outreach.
               </p>
 
               <div className="flex flex-wrap items-center gap-gutter-md">
                 <Link
-                  to="/prayer-house"
+                  to="/about"
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:bg-accent/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
                 >
-                  <span>Join Our Fellowship</span>
+                  <span>Discover Our Ministry</span>
                 </Link>
                 <Link
                   to="/contact"
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-white/10 backdrop-blur-sm text-on-primary border border-white/25 font-label text-label-lg hover:bg-white/20 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
                 >
-                  <span>Contact Prayer House</span>
+                  <span>Connect With Us</span>
                 </Link>
               </div>
 
@@ -201,10 +201,10 @@ export default function HomePage() {
           <div className="flex flex-col gap-gutter-sm max-w-2xl">
             <span className="font-label text-label-md text-secondary">Beracah Prayer House</span>
             <h2 className="font-headline text-headline-lg text-on-surface text-balance">
-              Plan your visit or request prayer
+              There Is a Place for You at Beracah.
             </h2>
             <p className="font-body text-body-md text-on-surface-muted text-pretty">
-              Connect with our pastoral office for prayer support, church membership, or directions to our Sunday and midweek services.
+              Connect with our pastoral office for prayer support, church fellowship, or directions to our Sunday and midweek services.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-gutter-md shrink-0">
@@ -213,6 +213,12 @@ export default function HomePage() {
               className="inline-flex items-center justify-center px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors"
             >
               <span>Join Our Fellowship</span>
+            </Link>
+            <Link
+              to="/prayer-request"
+              className="inline-flex items-center justify-center px-6 py-3 rounded bg-surface-card text-primary border border-outline font-label text-label-lg hover:bg-surface-low transition-colors"
+            >
+              <span>Submit Prayer Request</span>
             </Link>
             <Link
               to="/contact"
