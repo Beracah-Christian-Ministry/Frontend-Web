@@ -19,17 +19,34 @@ export default function HomePage() {
 
         <div className="relative max-w-7xl mx-auto px-page-margin py-section lg:py-section-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 items-end gap-gutter-xl">
-            <Reveal x={-24} y={0} className="lg:col-span-7 flex flex-col gap-gutter-lg">
-              <div className="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded bg-white/10 backdrop-blur-sm border border-white/20 text-accent font-label text-label-md">
-                <span>Beracah Christian Ministry · Beracah Prayer House</span>
+            <Reveal x={-24} y={0} className="lg:col-span-7 flex flex-col gap-gutter-md">
+              <div className="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded bg-white/10 backdrop-blur-sm border border-white/20 text-accent font-label text-label-md tracking-wide">
+                <span>BERACAH CHRISTIAN MINISTRY · SRI LANKA</span>
               </div>
 
-              <h1 className="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
-                Rooted in Prayer. Equipped for Service.
-              </h1>
+              <div className="flex flex-col gap-gutter-xs">
+                <h1 className="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
+                  WAITING FOR THE LORD
+                </h1>
+                <span className="font-mono text-mono-md text-accent tracking-widest">
+                  ISAIAH 40:31
+                </span>
+              </div>
+
+              <h2 className="font-headline text-headline-md text-on-primary">
+                Welcome to Beracah Christian Ministry
+              </h2>
 
               <p className="font-body text-body-lg text-surface-low max-w-prose text-pretty">
-                Advancing the Gospel of Jesus Christ through prayer, worship, biblical teaching, leadership development, and compassionate outreach.
+                A Christ-centered ministry committed to preaching the Gospel, raising disciples, and transforming lives through the power of the Holy Spirit.
+              </p>
+
+              <p className="font-body text-body-md text-on-primary font-medium max-w-prose">
+                Proclaiming hope, healing, and salvation through Jesus Christ.
+              </p>
+
+              <p className="font-headline text-title-md text-accent">
+                Bringing Hope. Building Faith. Reaching Nations.
               </p>
 
               <div className="flex flex-wrap items-center gap-gutter-md">
