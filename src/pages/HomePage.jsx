@@ -51,16 +51,16 @@ export default function HomePage() {
 
               <div className="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-xs">
                 <Link
-                  to="/prayer-house"
+                  to="/ministries"
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:bg-accent/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
                 >
-                  <span>Join Our Fellowship</span>
+                  <span>Join Our Ministries</span>
                 </Link>
                 <Link
                   to="/contact"
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-white/10 backdrop-blur-sm text-on-primary border border-white/25 font-label text-label-lg hover:bg-white/20 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
                 >
-                  <span>Contact Prayer House</span>
+                  <span>Contact Us</span>
                 </Link>
               </div>
             </Reveal>

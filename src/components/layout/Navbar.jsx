@@ -17,10 +17,9 @@ export default function Navbar() {
             alt="Beracah Christian Ministry logo"
             className="w-11 h-11 rounded object-contain bg-white p-0.5 border border-outline shrink-0"
           />
-          <div className="flex flex-col">
-            <span className="font-headline text-title-md text-on-surface leading-tight">Beracah</span>
-            <span className="font-body text-label-sm text-on-surface-muted">Christian Ministry</span>
-          </div>
+          <span className="font-headline text-title-md text-on-surface leading-tight whitespace-nowrap tracking-tight">
+            BERACAH CHRISTIAN MINISTRY
+          </span>
         </Link>
 
         <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-gutter-md">
