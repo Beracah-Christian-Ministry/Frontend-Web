@@ -18,13 +18,13 @@ export default function HomePage() {
         />
 
         <div className="relative max-w-7xl mx-auto px-page-margin py-section lg:py-section-lg">
-          <div className="grid grid-cols-1 lg:grid-cols-12 items-end gap-gutter-xl">
-            <Reveal x={-24} y={0} className="lg:col-span-7 flex flex-col gap-gutter-md">
-              <div className="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded bg-white/10 backdrop-blur-sm border border-white/20 text-accent font-label text-label-md tracking-wide">
+          <div className="max-w-4xl mx-auto">
+            <Reveal y={20} className="flex flex-col items-center text-center gap-gutter-md">
+              <div className="inline-flex items-center gap-gutter-sm self-center px-3 py-1 rounded bg-white/10 backdrop-blur-sm border border-white/20 text-accent font-label text-label-md tracking-wide">
                 <span>BERACAH CHRISTIAN MINISTRY · SRI LANKA</span>
               </div>
 
-              <div className="flex flex-col gap-gutter-xs">
+              <div className="flex flex-col items-center gap-gutter-xs">
                 <h1 className="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
                   WAITING FOR THE LORD
                 </h1>
@@ -37,11 +37,11 @@ export default function HomePage() {
                 Welcome to Beracah Christian Ministry
               </h2>
 
-              <p className="font-body text-body-lg text-surface-low max-w-prose text-pretty">
+              <p className="font-body text-body-lg text-surface-low max-w-prose mx-auto text-pretty">
                 A Christ-centered ministry committed to preaching the Gospel, raising disciples, and transforming lives through the power of the Holy Spirit.
               </p>
 
-              <p className="font-body text-body-md text-on-primary font-medium max-w-prose">
+              <p className="font-body text-body-md text-on-primary font-medium max-w-prose mx-auto">
                 Proclaiming hope, healing, and salvation through Jesus Christ.
               </p>
 
@@ -49,18 +49,18 @@ export default function HomePage() {
                 Bringing Hope. Building Faith. Reaching Nations.
               </p>
 
-              <div className="flex flex-wrap items-center gap-gutter-md">
+              <div className="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-xs">
                 <Link
-                  to="/about"
+                  to="/prayer-house"
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:bg-accent/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
                 >
-                  <span>Discover Our Ministry</span>
+                  <span>Join Our Fellowship</span>
                 </Link>
                 <Link
                   to="/contact"
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-white/10 backdrop-blur-sm text-on-primary border border-white/25 font-label text-label-lg hover:bg-white/20 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
                 >
-                  <span>Connect With Us</span>
+                  <span>Contact Prayer House</span>
                 </Link>
               </div>
             </Reveal>
